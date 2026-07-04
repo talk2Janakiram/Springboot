@@ -1,4 +1,4 @@
-package com.git.initialproject.initial_project;
+package com.git.initialproject.initialproject;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
